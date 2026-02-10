@@ -1,0 +1,14 @@
+# Python runtime
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+
+# Logs (runtime output)
+logs/
+*.log
+
+# Secrets
+.env
